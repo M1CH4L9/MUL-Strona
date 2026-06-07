@@ -1,0 +1,215 @@
+/*
+ Podstawowy opis składni języka CSS:
+ - do znaczników odwołujemy się nazwą znacznika, np. body
+ - do identyfikatorów odwołujemy się przez #, np. #container
+ - do klas odwołujemy się przez kropkę, np. .lead
+*/
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	background-color: #117EAE;
+	background-image: url("../obrazy/tlobg.gif");
+	background-repeat: repeat-x;
+	color: #555555;
+	font-family: Tahoma, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	margin: 0;
+	padding: 0;
+}
+
+p {
+	line-height: 1.35em;
+	padding-bottom: 1.2em;
+}
+
+h1,
+h2,
+h3 {
+	color: #555555;
+	margin: 0 0 12px;
+}
+
+h1 {
+	font-size: 2em;
+}
+
+h2 {
+	font-size: 1.55em;
+}
+
+h3 {
+	font-size: 1.1em;
+}
+
+#container {
+	margin: 0 auto;
+	width: 930px;
+}
+
+#naglowek {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	height: 65px;
+	padding: 10px 20px;
+	color: #f6f6f6;
+}
+
+#naglowek #logo img {
+	display: block;
+}
+
+#naglowek #links {
+	width: 50%;
+}
+
+#naglowek #links ul {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+#naglowek #links img {
+	height: 45px;
+	display: block;
+}
+
+#tresc {
+	display: flex;
+	background: url("../obrazy/white_wall.png");
+	min-height: 400px;
+}
+
+#lewakolumna {
+	width: 240px;
+	flex-shrink: 0;
+	padding: 20px 0;
+}
+
+#menu ul {
+	list-style: none;
+	margin: 0;
+	padding: 0 10px 0 15px;
+}
+
+#menu a {
+	background: url("../obrazy/strzalka.gif") no-repeat 0 10px;
+	border-bottom: 1px dotted #aaaaaa;
+	color: #4d4d4d;
+	display: block;
+	font-weight: bold;
+	padding: 5px 3px 5px 16px;
+	text-decoration: none;
+}
+
+#menu a:hover,
+#menu a:focus {
+	color: #117EAE;
+}
+
+#menu #active {
+	color: red;
+}
+
+#prawakolumna {
+	flex: 1;
+	padding: 10px 20px;
+}
+
+#crunch {
+	margin-bottom: 10px;
+	padding: 10px 0;
+}
+
+#crunch a {
+	color: #4d4d4d;
+	text-decoration: none;
+}
+
+#content::after {
+	clear: both;
+	content: "";
+	display: table;
+}
+
+#content .lead {
+	font-weight: bold;
+	padding-bottom: 0.6em;
+}
+
+#zdjecie {
+	background: #ffffff;
+	border: 3px solid #dddddd;
+	float: right;
+	margin: 10px 0 15px 25px;
+	max-width: 266px;
+	padding: 10px;
+}
+
+#stopka {
+	margin-top: 10px;
+	text-align: center;
+	padding: 8px;
+	background: url("../obrazy/white_wall.png");
+	color: #555555;
+}
+
+#stopka p {
+	margin: 0;
+	padding: 0;
+}
+
+.media-audio {
+ clear: both;
+ margin-top: 30px;
+}
+.media-audio>* {
+ display: block;
+ margin: 8px 0;
+}
+
+.lightbox-overlay {
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 100%;
+ background: rgba(0, 0, 0, 0.8);
+ display: none; /* Domyślnie ukryte */
+ justify-content: center;
+ align-items: center;
+ z-index: 1000;
+}
+.lightbox-overlay.active {
+ display: flex; /* Klasa dodawana przez JS ujawnia element */
+}
+.lightbox-overlay img {
+ max-width: 90%;
+ max-height: 90%;
+}
+
+body.dark-mode {
+    background-color: #1a1a1a;
+    background-image: none;
+    color: #cccccc;
+}
+body.dark-mode h1, body.dark-mode h2, body.dark-mode h3 {
+    color: #ffffff;
+}
+body.dark-mode #tresc, body.dark-mode #stopka {
+    background: #2a2a2a;
+}
+body.dark-mode #menu a {
+    color: #cccccc;
+}
+body.dark-mode #menu a:hover {
+    color: #ffffff;
+}

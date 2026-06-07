@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Michał Berlak">
+	<meta name="description" content="Prosta responsywna strona wykonana w HTML5 i CSS na zajęcia z multimediów.">
+	<title>Strona główna - Michał Berlak</title>
+	<link rel="stylesheet" type="text/css" href="css/style_desktop.css">
+	<link rel="stylesheet" type="text/css" media="only screen and (max-width:500px)" href="css/style_mobile.css">
+</head>
+
+<body>
+	<div id="container">
+		<header id="naglowek">
+			<div id="logo">
+				<a href="index.html"><img src="obrazy/logo.png" alt="MULTimedia"></a>
+			</div>
+			<aside id="links" aria-label="Linki zewnętrzne">
+				<ul>
+					<li><a href="https://pja.edu.pl/" target="_blank" rel="noopener noreferrer"><img src="obrazy/logopjwstk.png" alt="PJATK"></a></li>
+					<li><a href="https://x.com/" target="_blank" rel="noopener noreferrer"><img src="obrazy/logotwitter.png" alt="Twitter / X"></a></li>
+					<li><a href="https://www.apple.com/" target="_blank" rel="noopener noreferrer"><img src="obrazy/logoapple.png" alt="Apple"></a></li>
+					<li><a href="https://www.wp.pl/" target="_blank" rel="noopener noreferrer"><img src="obrazy/logowp.png" alt="Wirtualna Polska"></a></li>
+					<li><a href="https://www.microsoft.com/pl-pl/windows" target="_blank" rel="noopener noreferrer"><img src="obrazy/logowin.png" alt="Windows"></a></li>
+				</ul>
+			</aside>
+		</header>
+
+		<div id="tresc">
+			<div id="lewakolumna">
+				<nav id="menu" aria-label="Menu strony">
+					<ul>
+						<li><a href="index.html" id="active">Strona główna</a></li>
+						<li><a href="autor.html">O Autorze</a></li>
+						<li><a href="galeria.html">Galeria zdjęć</a></li>
+						<li><a href="kontakt.html">Kontakt</a></li>
+					</ul>
+				</nav>
+			</div>
+
+			<main id="prawakolumna">
+				<div id="crunch">
+					<a href="index.html">Strona główna</a>&nbsp;&gt;&nbsp;
+				</div>
+				<article id="content">
+					<h3>Strona główna</h3>
+					<p class="lead">Moje ćwiczenia z formatowania tekstu</p>
+					<img id="zdjecie" src="obrazy/foto.jpg" alt="Widok na jasne budynki nad wodą i palmy">
+					<h1>Nagłówek 1</h1>
+					<p>
+						Sed magna et est placerat pulvinar faucibus eget nisi. Vestibulum 
+						accumsan, odio non iaculis sollicitudin, mauris nibh consequat 
+						enim, nec ultricies dui dolor eget quam. Curabitur eros elit, 
+						iaculis blandit blandit at, semper sed nisi. Nunc egestas tellus 
+						sed elit aliquam eu consectetur nisl auctor. Suspendisse egestas 
+						rutrum eros, nec laoreet arcu accumsan vitae. Sed quam neque, 
+						pretium sagittis venenatis nec, semper in eros. Suspendisse egestas 
+						rutrum eros, nec laoreet arcu accumsan vitae. Sed quam neque, 
+						pretium sagittis venenatis nec, semper in eros. Suspendisse egestas 
+						rutrum eros, nec laoreet arcu accumsan vitae. Sed quam neque, 
+						pretium sagittis venenatis nec, semper in eros. 
+					</p>
+					<h2>Nagłówek 2</h2>
+					<p> 
+						Etiam hendrerit convallis mi, sed fermentum felis varius sed. 
+						Proin elementum lacus quis nulla malesuada interdum. Fusce nisi 
+						ante, fermentum quis gravida et, mattis eget tellus. Donec 
+						malesuada metus vel nisl luctus sed vulputate lacus viverra. Proin 
+						porttitor ultricies nisl, eu fringilla magna pellentesque ut. 
+						Nulla sit amet dui sit amet quam commodo posuere a laoreet odio. 
+					</p> 
+				</article>
+				<h1>Filmik</h1>
+				<p>
+					<div class="media-video">
+						<video width="100%" id="video-bbb" controls>
+						<source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+						</video>
+						<button id="play-btn" type="button">Odtwórz</button>
+					</div>
+				</p>
+				<h1>Audio</h1>
+				<p>
+					<div class="media-audio">
+						<input type="file" id="audio-picker" accept="audio/*">
+						<audio id="audio-player" controls></audio>
+						<label>Głośność: <input type="range" id="volume-slider" min="0" max="1"
+						step="0.1" value="1"></label>
+
+						<canvas id="audio-viz" width="600" height="120"></canvas>
+					</div>
+				</p>
+				<h1>Czytnik Tekstu (Zadanie 6)</h1>
+				<p>
+					<div class="media-speech">
+						<textarea id="text-to-read" rows="3" style="width: 100%; margin-bottom: 10px;" placeholder="Wpisz tu tekst..."></textarea><br>
+						<button id="read-btn" type="button">Czytaj na głos</button>
+					</div>
+				</p>
+
+				<h1>Tryb Ciemny (Zadanie 7)</h1>
+				<p>
+					<button id="theme-toggle" type="button">Zmień motyw strony</button>
+				</p>
+			</main>
+
+		</div>
+
+
+		<footer id="stopka">
+			<p>Michał, Berlak, s33975, 15c</p>
+		</footer>
+	</div>
+
+	<div id="lightbox" class="lightbox-overlay">
+	<img id="lightbox-img" src="obrazy/foto.jpg" alt="Powiększone zdjęcie">
+	</div>
+<script src="js/main.js"></script>	
+</body>
+
+</html>
